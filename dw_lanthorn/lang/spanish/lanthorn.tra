@@ -1,78 +1,78 @@
-@1=~Nuestros sabios han encontrado indicios del Farol en varios lugares de las tierras humanas. Sospechamos que el ladr√≥n ha desmontado el artefacto y ocultado sus lentes. Pero en cuanto a ese ladr√≥n, los sabios no han podido adivinar ad√≥nde fue, a pesar de sus mejores esfuerzos.~
+@1=~Nuestros sabios han encontrado indicios del Farol en varios lugares de las tierras humanas. Sospechamos que el ladrÛn ha desmontado el artefacto y ocultado sus lentes. Pero en cuanto a ese ladrÛn, los sabios no han podido adivinar adÛnde fue, a pesar de sus mejores esfuerzos.~
 
-@2=~Nuestros sabios han encontrado un rastro del Farol en tierras humanas, pero la firma m√°gica es d√©bil. Sospechamos que el ladr√≥n ha retirado una lente del Farol y la ha ocultado. Pero en cuanto a ese ladr√≥n, los sabios no han podido adivinar ad√≥nde fue, a pesar de sus mejores esfuerzos.~
+@2=~Nuestros sabios han encontrado un rastro del Farol en tierras humanas, pero la firma m·gica es dÈbil. Sospechamos que el ladrÛn ha retirado una lente del Farol y la ha ocultado. Pero en cuanto a ese ladrÛn, los sabios no han podido adivinar adÛnde fue, a pesar de sus mejores esfuerzos.~
 
-@3=~En cualquier caso, est√° claro que nuestros peores temores se han confirmado y que el Farol ya no se encuentra en territorio √©lfico.~
+@3=~En cualquier caso, est· claro que nuestros peores temores se han confirmado y que el Farol ya no se encuentra en territorio Èlfico.~
 
 
 // FOR TRANSLATORS: these strings are taken almost verbatim from strings 57946, 57948, 57949, 57950, 57951, 57952, 57954
 
-@4=~Un cristal de origen √©lfico se halla entre los servidores de la naturaleza, en las garras de las bestias que mueren ante el fuego.~
+@4=~Un cristal de origen Èlfico se halla entre los servidores de la naturaleza, en las garras de las bestias que mueren ante el fuego.~
 @5=~Bajo las calles de una ciudad humana, dentro del reino de los ciegos, la bestia no ve lo que posee incluso ahora.~
-@6=~Oculto durante mucho tiempo con el pasado de una familia, abandonado sin intenci√≥n cuando se sellaron los horrores de abajo. Desenterrado por invasores, trol y excavador, no saben lo que poseen.~
-@7=~En la guarida de un wyrm carmes√≠, pero no como una baratija del tesoro; una mentirosa se√±ala el camino hacia la riqueza, aunque no sabe qu√© es lo que sostiene.~
+@6=~Oculto durante mucho tiempo con el pasado de una familia, abandonado sin intenciÛn cuando se sellaron los horrores de abajo. Desenterrado por invasores, trol y excavador, no saben lo que poseen.~
+@7=~En la guarida de un wyrm carmesÌ, pero no como una baratija del tesoro; una mentirosa seÒala el camino hacia la riqueza, aunque no sabe quÈ es lo que sostiene.~
 @8=~Un traidor entre los ladrones busca alcanzar el liderazgo de un gremio renovado, sin saber el premio que posee.~
 @9=~Carcelero de la tiefling, no sabe lo que tiene. En el camino de los juglares y trovadores yace un premio dentro del altar.~
-@10=~En las garras de una bestia de sombra, entre las ruinas de la luz cerca de brujas y colinas. El cristal es una curiosidad, pero √©l desconoce su poder.~
+@10=~En las garras de una bestia de sombra, entre las ruinas de la luz cerca de brujas y colinas. El cristal es una curiosidad, pero Èl desconoce su poder.~
 
 // FOR TRANSLATORS: strings @11, @13 and @15 are adapted from Elhan's side comments in strings 55060, 55061, 55062
 
-@11=~No podemos ser m√°s espec√≠ficos que esto.~
+@11=~No podemos ser m·s especÌficos que esto.~
 @12=~Sabio, dile a <CHARNAME> la segunda de las adivinaciones.~
-@13=~Espero que esto tenga alg√∫n significado para ti, <CHARNAME>.~
-@14=~Sabio, pronuncia la √∫ltima adivinaci√≥n.~
-@15=~Lamento que sea tan confuso, pero creo que los sabios tienen la costumbre de serlo a prop√≥sito.~
+@13=~Espero que esto tenga alg˙n significado para ti, <CHARNAME>.~
+@14=~Sabio, pronuncia la ˙ltima adivinaciÛn.~
+@15=~Lamento que sea tan confuso, pero creo que los sabios tienen la costumbre de serlo a propÛsito.~
 
-@16=~Y a√∫n queda el asunto de la lente desaparecida. Aqu√≠ sabemos un poco, gracias a las adivinaciones de los sabios. Pero nuestro consejo es cr√≠ptico, como siempre lo son tales visiones. Sabio, dile a <CHARNAME> lo que hab√©is descubierto.~
+@16=~Y a˙n queda el asunto de la lente desaparecida. AquÌ sabemos un poco, gracias a las adivinaciones de los sabios. Pero nuestro consejo es crÌptico, como siempre lo son tales visiones. Sabio, dile a <CHARNAME> lo que habÈis descubierto.~
 
-@17=~Y a√∫n queda el asunto de las lentes desaparecidas. Aqu√≠ sabemos un poco, gracias a las adivinaciones de los sabios. Pero nuestro consejo es cr√≠ptico, como siempre lo son tales visiones. Sabio, dile a <CHARNAME> lo que hab√©is descubierto sobre la primera lente.~
-@18=~Eso es todo lo que hemos averiguado. No podemos intervenir en tierras humanas; <CHARNAME>, debemos confiar tambi√©n en ti para esto.~
-@19=~Los sabios me dicen que has recuperado todas las lentes desaparecidas. Te felicito, pero sin el Farol, todos tus esfuerzos ser√°n en vano.~
-@20=~Los sabios me dicen que has recuperado algunas de las lentes desaparecidas. Te felicito, pero sin el Farol y las lentes restantes, todos tus esfuerzos ser√°n en vano.~
-@21=~Los sabios me dicen que has recuperado la lente desaparecida. Te felicito, pero sin el Farol, todos tus esfuerzos ser√°n en vano.~
-@22=~Recuerda tambi√©n que tres de las lentes del Farol est√°n ocultas en alg√∫n lugar de Amn. Tambi√©n deben recuperarse si queremos prevalecer contra Irenicus.~
-@23=~Recuerda tambi√©n que dos de las lentes del Farol est√°n ocultas en alg√∫n lugar de Amn. Tambi√©n deben recuperarse si queremos prevalecer contra Irenicus.~
-@24=~Recuerda tambi√©n que una de las lentes del Farol est√° oculta en alg√∫n lugar de Amn. Tambi√©n debe recuperarse si queremos prevalecer contra Irenicus.~
-@25=~Demin, la gran sacerdotisa; ella te lo dir√°. Pero tendremos que penetrar en la ciudad para encontrarla.~
+@17=~Y a˙n queda el asunto de las lentes desaparecidas. AquÌ sabemos un poco, gracias a las adivinaciones de los sabios. Pero nuestro consejo es crÌptico, como siempre lo son tales visiones. Sabio, dile a <CHARNAME> lo que habÈis descubierto sobre la primera lente.~
+@18=~Eso es todo lo que hemos averiguado. No podemos intervenir en tierras humanas; <CHARNAME>, debemos confiar tambiÈn en ti para esto.~
+@19=~Los sabios me dicen que has recuperado todas las lentes desaparecidas. Te felicito, pero sin el Farol, todos tus esfuerzos ser·n en vano.~
+@20=~Los sabios me dicen que has recuperado algunas de las lentes desaparecidas. Te felicito, pero sin el Farol y las lentes restantes, todos tus esfuerzos ser·n en vano.~
+@21=~Los sabios me dicen que has recuperado la lente desaparecida. Te felicito, pero sin el Farol, todos tus esfuerzos ser·n en vano.~
+@22=~Recuerda tambiÈn que tres de las lentes del Farol est·n ocultas en alg˙n lugar de Amn. TambiÈn deben recuperarse si queremos prevalecer contra Irenicus.~
+@23=~Recuerda tambiÈn que dos de las lentes del Farol est·n ocultas en alg˙n lugar de Amn. TambiÈn deben recuperarse si queremos prevalecer contra Irenicus.~
+@24=~Recuerda tambiÈn que una de las lentes del Farol est· oculta en alg˙n lugar de Amn. TambiÈn debe recuperarse si queremos prevalecer contra Irenicus.~
+@25=~Demin, la gran sacerdotisa; ella te lo dir·. Pero tendremos que penetrar en la ciudad para encontrarla.~
 @26=~Por desgracia, nuestros temores se confirman: algunas de las lentes del Farol han sido retiradas y, sin ellas, su magia no puede atravesar el velo que Irenicus ha colocado alrededor de Suldanesselar. Redobla tus esfuerzos, <CHARNAME>; necesitamos esas lentes. Regresa a verme en cuanto las hayas encontrado.~
 @27=~Por desgracia, nuestros temores se confirman: una de las lentes del Farol ha sido retirada y, sin ella, su magia no puede atravesar el velo que Irenicus ha colocado alrededor de Suldanesselar. Redobla tus esfuerzos, <CHARNAME>; necesitamos esa lente. Regresa a verme en cuanto la hayas encontrado.~
-@28=~Afortunadamente veo que has recuperado la lente perdida. Con ella restaurada, el Farol est√° completo, y mis sabios me han instruido en su uso.~
-@29=~Afortunadamente veo que has recuperado las lentes perdidas. Con ellas restauradas, el Farol est√° completo, y mis sabios me han instruido en su uso.~
-@30=~Has regresado una vez m√°s. Los drow se han vuelto inquietos, aunque hemos derrotado a todas las partidas de guerra que han enviado contra nosotros. Pero Suldanesselar sigue perdida para nosotros, y cada noche temo m√°s por su pueblo.~
-@31=~¬°Tienes la lente que necesitamos! R√°pido, <CHARNAME>, d√°mela: los sabios me han explicado c√≥mo reparar el Farol y c√≥mo usarlo.~
-@32=~¬°Tienes las lentes que necesitamos! R√°pido, <CHARNAME>, d√°melas: los sabios me han explicado c√≥mo reparar el Farol y c√≥mo usarlo.~
-@33=~Y sin embargo, mis sabios me dicen que a√∫n no has recuperado las lentes que buscamos. Date prisa: la situaci√≥n de los elfos empeora con cada d√≠a que pasa.~
-@34=~Y sin embargo, mis sabios me dicen que a√∫n no has recuperado la lente que buscamos. Date prisa: la situaci√≥n de los elfos empeora con cada d√≠a que pasa.~
+@28=~Afortunadamente veo que has recuperado la lente perdida. Con ella restaurada, el Farol est· completo, y mis sabios me han instruido en su uso.~
+@29=~Afortunadamente veo que has recuperado las lentes perdidas. Con ellas restauradas, el Farol est· completo, y mis sabios me han instruido en su uso.~
+@30=~Has regresado una vez m·s. Los drow se han vuelto inquietos, aunque hemos derrotado a todas las partidas de guerra que han enviado contra nosotros. Pero Suldanesselar sigue perdida para nosotros, y cada noche temo m·s por su pueblo.~
+@31=~°Tienes la lente que necesitamos! R·pido, <CHARNAME>, d·mela: los sabios me han explicado cÛmo reparar el Farol y cÛmo usarlo.~
+@32=~°Tienes las lentes que necesitamos! R·pido, <CHARNAME>, d·melas: los sabios me han explicado cÛmo reparar el Farol y cÛmo usarlo.~
+@33=~Y sin embargo, mis sabios me dicen que a˙n no has recuperado las lentes que buscamos. Date prisa: la situaciÛn de los elfos empeora con cada dÌa que pasa.~
+@34=~Y sin embargo, mis sabios me dicen que a˙n no has recuperado la lente que buscamos. Date prisa: la situaciÛn de los elfos empeora con cada dÌa que pasa.~
 
-@35=~Se encuentra bajo las calles, en la prisi√≥n de un mago de Netheril muerto hace mucho tiempo, atado a trav√©s de los siglos mediante sacrificio. Pero solo si es despertado podr√° liberarse la lente.~
-@36=~Entre el bullicio de una ciudad humana, consumida por la ambici√≥n y el miedo a la muerte, ella sirve a un retorcido lich. Pero ninguno de los dos conoce el valor del tesoro que posee.~
-@37=~Entre la devoci√≥n, los Se√±ores Esclavistas tejen su red; sus sirvientes les traen muchas baratijas, y desconocen el valor de esta.~
-@38=~Un viejo enemigo posee la llave, pero la puerta est√° bajo las calles. El monstruo que habita all√≠ enrosca sus tent√°culos alrededor del premio sin saberlo.~
+@35=~Se encuentra bajo las calles, en la prisiÛn de un mago de Netheril muerto hace mucho tiempo, atado a travÈs de los siglos mediante sacrificio. Pero solo si es despertado podr· liberarse la lente.~
+@36=~Entre el bullicio de una ciudad humana, consumida por la ambiciÛn y el miedo a la muerte, ella sirve a un retorcido lich. Pero ninguno de los dos conoce el valor del tesoro que posee.~
+@37=~Entre la devociÛn, los SeÒores Esclavistas tejen su red; sus sirvientes les traen muchas baratijas, y desconocen el valor de esta.~
+@38=~Un viejo enemigo posee la llave, pero la puerta est· bajo las calles. El monstruo que habita allÌ enrosca sus tent·culos alrededor del premio sin saberlo.~
 
-@120=~La ciudad √©lfica requiere mi ayuda
+@120=~La ciudad Èlfica requiere mi ayuda
 
-Aunque he recuperado el Farol de Rhynn de manos de Bodhi, es in√∫til sin las lentes que ella retir√≥. Debo seguir las pistas de los sabios, encontrarlas y devolv√©rselas a Elhan si quiero llegar a Suldanesselar.~
+Aunque he recuperado el Farol de Rhynn de manos de Bodhi, es in˙til sin las lentes que ella retirÛ. Debo seguir las pistas de los sabios, encontrarlas y devolvÈrselas a Elhan si quiero llegar a Suldanesselar.~
 
-@121=~La ciudad √©lfica requiere mi ayuda
+@121=~La ciudad Èlfica requiere mi ayuda
 
-Aunque he recuperado el Farol de Rhynn de manos de Bodhi, es in√∫til sin la lente que ella retir√≥. Debo seguir la pista de los sabios, encontrarla y devolv√©rsela a Elhan si quiero llegar a Suldanesselar.~
+Aunque he recuperado el Farol de Rhynn de manos de Bodhi, es in˙til sin la lente que ella retirÛ. Debo seguir la pista de los sabios, encontrarla y devolvÈrsela a Elhan si quiero llegar a Suldanesselar.~
 
-@122=~La ciudad √©lfica requiere mi ayuda
+@122=~La ciudad Èlfica requiere mi ayuda
 
-He encontrado una lente del Farol de Rhynn. Bodhi debi√≥ ocultarla aqu√≠ cuando rob√≥ el Farol del templo √©lfico.~
+He encontrado una lente del Farol de Rhynn. Bodhi debiÛ ocultarla aquÌ cuando robÛ el Farol del templo Èlfico.~
 
-@135=~La ciudad √©lfica requiere mi ayuda
+@135=~La ciudad Èlfica requiere mi ayuda
 
-"Se encuentra bajo las calles, en la prisi√≥n de un mago de Netheril muerto hace mucho tiempo, atado a trav√©s de los siglos mediante sacrificio. Pero solo si es despertado podr√° liberarse la lente."~
+"Se encuentra bajo las calles, en la prisiÛn de un mago de Netheril muerto hace mucho tiempo, atado a travÈs de los siglos mediante sacrificio. Pero solo si es despertado podr· liberarse la lente."~
 
-@136=~La ciudad √©lfica requiere mi ayuda
+@136=~La ciudad Èlfica requiere mi ayuda
 
-"Entre el bullicio de una ciudad humana, consumida por la ambici√≥n y el miedo a la muerte, ella sirve a un retorcido lich. Pero ninguno de los dos conoce el valor del tesoro que posee."~
+"Entre el bullicio de una ciudad humana, consumida por la ambiciÛn y el miedo a la muerte, ella sirve a un retorcido lich. Pero ninguno de los dos conoce el valor del tesoro que posee."~
 
-@137=~La ciudad √©lfica requiere mi ayuda
+@137=~La ciudad Èlfica requiere mi ayuda
 
-"Oculto entre la devoci√≥n, los Se√±ores Esclavistas tejen su red; sus sirvientes les traen muchas baratijas, y desconocen el valor de esta."~
+"Oculto entre la devociÛn, los SeÒores Esclavistas tejen su red; sus sirvientes les traen muchas baratijas, y desconocen el valor de esta."~
 
-@138=~La ciudad √©lfica requiere mi ayuda
+@138=~La ciudad Èlfica requiere mi ayuda
 
-"Un viejo enemigo posee la llave, pero la puerta est√° bajo las calles. El monstruo que habita all√≠ enrosca sus tent√°culos alrededor del premio sin saberlo."~
+"Un viejo enemigo posee la llave, pero la puerta est· bajo las calles. El monstruo que habita allÌ enrosca sus tent·culos alrededor del premio sin saberlo."~
